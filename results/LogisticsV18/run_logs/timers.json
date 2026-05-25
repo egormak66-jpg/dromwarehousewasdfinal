@@ -1,0 +1,68 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1779711239",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Makk\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn drone_config.yaml --run-id=LogisticsV18",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1779711374"
+    },
+    "total": 134.66194030000042,
+    "count": 1,
+    "self": 0.011051400004362222,
+    "children": {
+        "run_training.setup": {
+            "total": 0.10553139999683481,
+            "count": 1,
+            "self": 0.10553139999683481
+        },
+        "TrainerController.start_learning": {
+            "total": 134.54535749999923,
+            "count": 1,
+            "self": 0.00013530000069295056,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 9.103015400000004,
+                    "count": 1,
+                    "self": 9.103015400000004
+                },
+                "TrainerController.advance": {
+                    "total": 124.95156819999829,
+                    "count": 1,
+                    "self": 2.1199997718213126e-05,
+                    "children": {
+                        "env_step": {
+                            "total": 124.95154700000057,
+                            "count": 1,
+                            "self": 124.95154170000387,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 5.299996701069176e-06,
+                                    "count": 1,
+                                    "self": 5.299996701069176e-06
+                                }
+                            }
+                        }
+                    }
+                },
+                "TrainerController._save_models": {
+                    "total": 0.4906386000002385,
+                    "count": 1,
+                    "self": 0.03171170000132406,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.45892689999891445,
+                            "count": 1,
+                            "self": 0.45892689999891445
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

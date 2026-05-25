@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/External/Scenes/Demo Tester.unity
+    guid: da5f92d14d26d4b458d0408c3757eb2a
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/Spaceship Controller.unity
+    guid: ad30e06a46c817f4684a542771fdfd7b
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/Keyboard/Drone Controller
+      2D (Keyboard).unity
+    guid: 35cc9284b1052ff4ab1158835ad9cb7f
+  - enabled: 1
+    path: Assets/Megapoly.Art/Warehouse Pack/Scenes/Drone Controller 3D (Keyboard).unity
+    guid: 69e44035c0efb4475899e3c068fb3181
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/Mobile/Drone Controller 3D
+      (Mobile).unity
+    guid: 84d2610ae7d740d47b9715241c0c49ab
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/Mouse/Drone Controller 3D
+      (Full Mouse Controls).unity
+    guid: f5c1a445ab0019e41b69862d99b111e3
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/Mouse/Drone Controller 3D
+      (Mouse Roll and Pitch).unity
+    guid: 0c1d3ffe0897a394ca9c06f7da28ed1a
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/Mouse/Drone Controller 3D
+      (Mouse Yaw and Lift).unity
+    guid: 403b2a3313686084da3129601b02c065
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/TopDown/Test Topdown Sideways
+      Movement Spaceship.unity
+    guid: 511bac0d405fcce4297f3a8a782b0fdc
+  - enabled: 1
+    path: Assets/RageRun Games/Easy Flying System/Demo/TopDown/Test Topdown Spaceship.unity
+    guid: 036d41710e1756649ae7a2d5954fc225
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+  m_UseUCBPForAssetBundles: 0

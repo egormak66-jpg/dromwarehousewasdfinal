@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1779729860",
+        "python_version": "3.10.12 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 19:01:18) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Makk\\miniconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/drone_config.yaml --run-id=EgorDroneV20",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1779729867"
+    },
+    "total": 6.973627799998212,
+    "count": 1,
+    "self": 0.009451299993088469,
+    "children": {
+        "run_training.setup": {
+            "total": 0.1107317000059993,
+            "count": 1,
+            "self": 0.1107317000059993
+        },
+        "TrainerController.start_learning": {
+            "total": 6.853444799999124,
+            "count": 1,
+            "self": 8.010000601643696e-05,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 6.853350099998352,
+                    "count": 1,
+                    "self": 6.853350099998352
+                },
+                "TrainerController._save_models": {
+                    "total": 1.4599994756281376e-05,
+                    "count": 1,
+                    "self": 1.4599994756281376e-05
+                }
+            }
+        }
+    }
+}
